@@ -1,3 +1,7 @@
 body {
-    background-color: rgb(106, 106, 106);
+    background-color: rgb(78, 78, 78);
+}
+
+.section_head {
+    background: linear-gradient(to left, rgba(0, 255, 255, 0.408), rgba(0, 0, 255, 0.292));
 }
